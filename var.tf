@@ -1,14 +1,11 @@
 variable "AWS_REGION" {
-    default = "ap-southeast-1"
+    default = "us-east-1"
 }
 variable "AWS_AMI" {
-    default = "ami-0435fcf800fb5418d"
-}
-variable "AWS_AMI_UBUNTU" {
-    default = "ami-02c7683e4ca3ebf58"
+    default = "ami-02dfbd4ff395f2a1b"
 }
 variable "az" {
-    default = "ap-southeast-1a"
+    default = "us-east-1a"
 }
 variable "akey" {
     default = ""
@@ -17,8 +14,8 @@ variable "skey" {
     default = ""
 }
 variable "pkey" {
-    default = "Linux-Singapore-Key-Pair"
+    default = "newkey"
 }
 variable "rpass" {
-    default = "111"
+    default = "Vishu@123#"
 }
